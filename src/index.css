@@ -1,0 +1,7 @@
+@import "tailwindcss";
+
+@layer components {
+  body {
+    @apply bg-gray-900 text-white;
+  }
+}
